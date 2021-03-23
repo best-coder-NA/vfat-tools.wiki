@@ -1,1 +1,1 @@
-- Remove Weekly APR %
+- Remove Weekly APR % (Bloomie)
