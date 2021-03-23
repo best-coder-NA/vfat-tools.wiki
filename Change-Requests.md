@@ -1,0 +1,1 @@
+- Remove Weekly APR %
