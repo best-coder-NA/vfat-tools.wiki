@@ -1,1 +1,2 @@
 - Remove Weekly APR % (Bloomie)
+- Add permanent Staking button
